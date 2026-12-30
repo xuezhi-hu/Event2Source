@@ -12,3 +12,4 @@ models/
 runs/
 outputs/
 .DS_Store
+.idea/

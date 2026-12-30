@@ -1,5 +1,7 @@
 # Event2Source
 
+[English](README.md) · [简体中文](README.zh-CN.md)
+
 Event2Source is a lightweight memory system for long-term conversational question answering. It uses dependency-guided event indexing to locate relevant parts of a conversation and recovers the original dialogue excerpts for the answer model.
 
 ## Repository scope
