@@ -1,0 +1,10 @@
+{
+  "question_id": "backpack",
+  "question": "When did Morgan's backpack arrive?",
+  "question_date": "2025-02-03",
+  "turns": [
+    {"id": "D1:1", "session": "S1", "role": "Morgan", "date": "2025-01-15", "text": "I bought a new backpack today."},
+    {"id": "D2:1", "session": "S2", "role": "Casey", "date": "2025-01-24", "text": "When did your backpack arrive?"},
+    {"id": "D2:2", "session": "S2", "role": "Morgan", "date": "2025-01-24", "text": "It arrived four days ago."}
+  ]
+}
